@@ -1,0 +1,10 @@
+{
+  "name": "cmmc",
+  "version": "0.1.0",
+  "description": "CMMC Level 1 and Level 2 compliance skills for Claude Code. Audit codebases against FAR 52.204-21 (17 controls) and NIST SP 800-171 Rev 2 (110 controls). Generate evidence artifacts, detect policy-to-code drift, map system boundaries, and plan compliance programs.",
+  "keywords": ["cmmc", "compliance", "security", "nist", "far", "cui", "fci", "dod", "cybersecurity"],
+  "author": {
+    "name": "Cort Fritz"
+  },
+  "repository": "https://github.com/cortfritz/cmmc-skill"
+}
